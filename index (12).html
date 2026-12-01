@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="static/styles/styles.css">
 </head>
 <body>
-  <svg style="display:none"><symbol id="msg" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></symbol></svg>
+  
 
   <div class="wrapper">
     <main class="main-section">
@@ -51,116 +51,85 @@
         </article>
       </section>
 
-      <section class="about grid-2" id="about">
+            <section class="about grid-2" id="about">
         <div class="about-image">
-          <span class="plus plus-top"></span><span class="plus plus-right"></span>
-          <span class="plus plus-left"></span><span class="plus plus-bottom"></span>
-          <img src="static/images/doctor.png" alt="Doctor">
+          <img class="pluses-overlay" src="static/images/pluses.jpg" alt="Pluses">
+          <img class="doctor-photo" src="static/images/doc.jpg" alt="Doctor">
         </div>
         <div>
           <p class="subtitle">About me</p>
           <h2>A dedicated doctor with the core mission to help</h2>
           <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quam proin nibh cursus at sed sagittis amet, sed. Tristique id nibh lobortis nunc elementum. Tellus quam mauris aenean turpis vulputate sodales nullam lobortis. Vulputate tortor tincidunt.</p>
-          <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
+          <a href="#contact" class="btn">Book an Appointment</a>
         </div>
       </section>
-    </main>
+
 
     <section class="services-intro grid-2" id="services">
       <div>
         <p class="subtitle">Services</p>
         <h2>Experienced in multiple medical practices</h2>
         <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Egestas egestas viverra turpis habitant eu sociis fermentum felis.</p>
-        <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
+        <a href="#contact" class="btn">Book an Appointment</a>
       </div>
-      <div class="services-image"><img src="static/images/services-illustration.png" alt="Services"></div>
+      <div class="services-image">
+        <img src="static/images/services-medical.png" alt="Services">
+      </div>
     </section>
 
     <section class="specialties">
-      <article class="specialty-card">
-        <img src="static/images/general.png" alt="General">
-        <h3>General</h3>
-        <p>Lorem ipsum dolor sit amet, consecte tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
-        <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
-      </article>
-      <article class="specialty-card">
-        <img src="static/images/pediatrics.png" alt="Pediatrics">
-        <h3>Pediatrics</h3>
-        <p>Lorem ipsum dolor sit amet, consecte tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
-        <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
-      </article>
-      <article class="specialty-card">
-        <img src="static/images/nutritional.png" alt="Nutritional">
-        <h3>Nutritional</h3>
-        <p>Lorem ipsum dolor sit amet, consecte tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
-        <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
-      </article>
-      <article class="specialty-card">
-        <img src="static/images/cardiology.png" alt="Cardiology">
-        <h3>Cardiology</h3>
-        <p>Lorem ipsum dolor sit amet, consecte tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
-        <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
-      </article>
-      <article class="specialty-card">
-        <img src="static/images/ophthalmology.png" alt="Ophthalmology">
-        <h3>Ophthalmology</h3>
-        <p>Lorem ipsum dolor sit amet, consecte tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
-        <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
-      </article>
-      <article class="specialty-card">
-        <img src="static/images/orthopedics.png" alt="Orthopedics">
-        <h3>Orthopedics</h3>
-        <p>Lorem ipsum dolor sit amet, consecte tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
-        <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
-      </article>
+      <a href="#contact" class="specialty-img-card"><img src="static/images/Без названия (3).jpg" alt="General"></a>
+      <a href="#contact" class="specialty-img-card"><img src="static/images/Без названия (6).jpg" alt="Pediatrics"></a>
+      <a href="#contact" class="specialty-img-card"><img src="static/images/Без названия (7).jpg" alt="Nutritional"></a>
+      <a href="#contact" class="specialty-img-card"><img src="static/images/Без названия (2).jpg" alt="Cardiology"></a>
+      <a href="#contact" class="specialty-img-card"><img src="static/images/Без названия (4).jpg" alt="Ophthalmology"></a>
+      <a href="#contact" class="specialty-img-card"><img src="static/images/Без названия (5).jpg" alt="Orthopedics"></a>
     </section>
 
     <section class="cta-banner">
       <p class="cta-subtitle">Book an appointment</p>
       <h2>Schedule a virtual or presential appointment today</h2>
       <p class="cta-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Egestas egestas viverra turpis habitant eu sociis fermentum felis.</p>
-      <a href="#contact" class="btn btn-white"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
+      <a href="#contact" class="btn btn-white">Book an Appointment</a>
     </section>
 
     <section class="why-doctor">
       <p class="subtitle center">Why Dr. Matthew Anderson?</p>
       <div class="video-box">
-        <img src="static/images/video-cover.jpg" alt="Video">
-        <button class="play-btn" aria-label="Play"><svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+        <img src="static/images/Без названия (8).jpg" alt="Video">
       </div>
       <h2>A dedicated doctor with the core mission to help</h2>
       <p class="description center">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quam proin nibh cursus at sed sagittis amet, sed. Tristique id nibh lobortis nunc elementum. Tellus quam mauris aenean turpis vulputate sodales nullam lobortis. Vulputate tortor tincidunt.</p>
       <div class="badges-row">
-        <div class="badge-pill"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>+15 years of experience</span></div>
-        <div class="badge-pill"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span>Urgent 24 hour service</span></div>
-        <div class="badge-pill"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg><span>High quality care</span></div>
+        <div class="badge-pill">+15 years of experience</div>
+        <div class="badge-pill">Urgent 24 hour service</div>
+        <div class="badge-pill">High quality care</div>
       </div>
     </section>
 
     <section class="testimonials">
       <h2>What our great customers say about Dr. Matthew Anderson</h2>
       <p class="description center">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
-      <div class="testimonials-wrapper">
-        <button class="slider-arrow">&#8249;</button>
-        <div class="testimonials-grid">
-          <article class="review-card">
-            <p class="review-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
-            <div class="reviewer"><img src="static/images/avatar1.jpg" alt="Samy"><div><h4>Samy White</h4><span>Cardiology Patient</span></div></div>
-          </article>
-          <article class="review-card">
-            <p class="review-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
-            <div class="reviewer"><img src="static/images/avatar2.jpg" alt="Arthur"><div><h4>Arthur Northon</h4><span>Nutrion Patient</span></div></div>
-          </article>
-          <article class="review-card">
-            <p class="review-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
-            <div class="reviewer"><img src="static/images/avatar3.jpg" alt="Kevin"><div><h4>Kevin Smith</h4><span>Orthopedics Patient</span></div></div>
-          </article>
-          <article class="review-card">
-            <p class="review-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
-            <div class="reviewer"><img src="static/images/avatar4.jpg" alt="Amanda"><div><h4>Amanda Jackson</h4><span>Ophthalmology Patient</span></div></div>
-          </article>
-        </div>
-        <button class="slider-arrow">&#8250;</button>
+      <div class="testimonials-images">
+        <img src="static/images/Без названия (9).jpg" alt="Reviews 1">
+        <img src="static/images/Без названия (10).jpg" alt="Reviews 2">
       </div>
     </section>
 
+    <footer class="footer" id="contact">
+      <div class="footer-top">
+        <div>
+          <h2>Doctor</h2>
+          <p class="address">8 W. South St. Buford, GA 30518<br>5 Briarwood Lane Vienna, VA 22180 RER</p>
+        </div>
+        <div class="footer-col"><h4>Company Info</h4><ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#">Blog</a></li></ul></div>
+        <div class="footer-col"><h4>Book Now</h4><ul><li><a href="#contact">Appointment</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:+1123456789">+1 123456789</a></li><li><a href="mailto:remmcal@mail.com">remmcal@mail.com</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© Doctor all rights 2023 - Designed by remmcal</div>
+    </footer>
+  </div>
+</body>
+</html>
+
+      
