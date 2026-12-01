@@ -1,92 +1,166 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Doctor - Landing Page</title>
-    <link href="https://googleapis.com" rel="stylesheet">
-    <link rel="stylesheet" href="static/styles/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor - Landing Page</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="static/styles/styles.css">
 </head>
 <body>
-<div class="wrapper">
+  <svg style="display:none"><symbol id="msg" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></symbol></svg>
+
+  <div class="wrapper">
     <main class="main-section">
+      <header>
+        <div class="header-logo">
+          <h1>Doctor</h1>
+          <img src="static/images/logo.svg" alt="Plus">
+        </div>
+        <nav class="header-nav">
+          <a href="#home" class="active">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book Now</a>
+      </header>
 
-        <header>
-            <div class="header-logo">
-                <h1>Doctor</h1>
-                <img src="static/images/logo.svg" alt="Plus icon">
-            </div>
-            <nav class="header-nav">
-                <a href="#home" class="active">Home</a>
-                <a href="#about">About</a>
-                <a href="#services">Services</a>
-                <a href="#contact">Contact</a>
-            </nav>
-            <a href="#contact" class="btn">
-                <svg class="icon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg>
-                Book Now
-            </a>
-        </header>
+      <section class="hero grid-2" id="home">
+        <div>
+          <p class="subtitle">Dr. Matthew Anderson</p>
+          <h2>A dedicated doctor you can trust</h2>
+          <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Elementum eget vel, nunc nulla feugiat. Metus ut.</p>
+          <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an appointment</a>
+        </div>
+        <div class="hero-image"><img src="static/images/Doctors.png" alt="Doctors"></div>
+      </section>
 
-        <section class="hero" id="home">
-            <div class="hero-text">
-                <p class="subtitle">Dr. Matthew Anderson</p>
-                <h2>A dedicated doctor you can trust</h2>
-                <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Elementum eget vel, nunc nulla feugiat. Metus ut.</p>
-                <a href="#contact" class="btn">
-                    <svg class="icon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg>
-                    Book an appointment
-                </a>
-            </div>
-            <div class="hero-image">
-                <img src="static/images/Doctors.png" alt="Doctors">
-            </div>
-        </section>
+      <section class="features">
+        <article class="feature-card">
+          <svg class="feature-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <div><h3>24 hour service</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></div>
+        </article>
+        <article class="feature-card">
+          <svg class="feature-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>
+          <div><h3>8 years of experience</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></div>
+        </article>
+        <article class="feature-card">
+          <svg class="feature-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg>
+          <div><h3>High quality care</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></div>
+        </article>
+      </section>
 
-        <section class="features" id="services">
-            <article class="feature-card">
-                <svg class="feature-icon" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-                <div>
-                    <h3>24 hour service</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-                </div>
-            </article>
-            <article class="feature-card">
-                <svg class="feature-icon" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>
-                <div>
-                    <h3>8 years of experience</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-                </div>
-            </article>
-            <article class="feature-card">
-                <svg class="feature-icon" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg>
-                <div>
-                    <h3>High quality care</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-                </div>
-            </article>
-        </section>
-
-        <section class="about" id="about">
-            <div class="about-image">
-                <span class="plus plus-top"></span>
-                <span class="plus plus-right"></span>
-                <span class="plus plus-left"></span>
-                <span class="plus plus-bottom"></span>
-                <img src="static/images/doctor.png" alt="Doctor at his desk">
-            </div>
-            <div class="about-text">
-                <p class="subtitle">About me</p>
-                <h2>A dedicated doctor with the core mission to help</h2>
-                <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quam proin nibh cursus at sed sagittis amet, sed. Tristique id nibh lobortis nunc elementum. Tellus quam mauris aenean turpis vulputate sodales nullam lobortis. Vulputate tortor tincidunt.</p>
-                <a href="#contact" class="btn">
-                    <svg class="icon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg>
-                    Book an Appointment
-                </a>
-            </div>
-        </section>
-
+      <section class="about grid-2" id="about">
+        <div class="about-image">
+          <span class="plus plus-top"></span><span class="plus plus-right"></span>
+          <span class="plus plus-left"></span><span class="plus plus-bottom"></span>
+          <img src="static/images/doctor.png" alt="Doctor">
+        </div>
+        <div>
+          <p class="subtitle">About me</p>
+          <h2>A dedicated doctor with the core mission to help</h2>
+          <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quam proin nibh cursus at sed sagittis amet, sed. Tristique id nibh lobortis nunc elementum. Tellus quam mauris aenean turpis vulputate sodales nullam lobortis. Vulputate tortor tincidunt.</p>
+          <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
+        </div>
+      </section>
     </main>
-</div>
-</body>
-</html>
+
+    <section class="services-intro grid-2" id="services">
+      <div>
+        <p class="subtitle">Services</p>
+        <h2>Experienced in multiple medical practices</h2>
+        <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Egestas egestas viverra turpis habitant eu sociis fermentum felis.</p>
+        <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
+      </div>
+      <div class="services-image"><img src="static/images/services-illustration.png" alt="Services"></div>
+    </section>
+
+    <section class="specialties">
+      <article class="specialty-card">
+        <img src="static/images/general.png" alt="General">
+        <h3>General</h3>
+        <p>Lorem ipsum dolor sit amet, consecte tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
+        <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
+      </article>
+      <article class="specialty-card">
+        <img src="static/images/pediatrics.png" alt="Pediatrics">
+        <h3>Pediatrics</h3>
+        <p>Lorem ipsum dolor sit amet, consecte tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
+        <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
+      </article>
+      <article class="specialty-card">
+        <img src="static/images/nutritional.png" alt="Nutritional">
+        <h3>Nutritional</h3>
+        <p>Lorem ipsum dolor sit amet, consecte tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
+        <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
+      </article>
+      <article class="specialty-card">
+        <img src="static/images/cardiology.png" alt="Cardiology">
+        <h3>Cardiology</h3>
+        <p>Lorem ipsum dolor sit amet, consecte tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
+        <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
+      </article>
+      <article class="specialty-card">
+        <img src="static/images/ophthalmology.png" alt="Ophthalmology">
+        <h3>Ophthalmology</h3>
+        <p>Lorem ipsum dolor sit amet, consecte tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
+        <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
+      </article>
+      <article class="specialty-card">
+        <img src="static/images/orthopedics.png" alt="Orthopedics">
+        <h3>Orthopedics</h3>
+        <p>Lorem ipsum dolor sit amet, consecte tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
+        <a href="#contact" class="btn"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
+      </article>
+    </section>
+
+    <section class="cta-banner">
+      <p class="cta-subtitle">Book an appointment</p>
+      <h2>Schedule a virtual or presential appointment today</h2>
+      <p class="cta-desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Egestas egestas viverra turpis habitant eu sociis fermentum felis.</p>
+      <a href="#contact" class="btn btn-white"><svg class="icon"><use href="#msg"/></svg> Book an Appointment</a>
+    </section>
+
+    <section class="why-doctor">
+      <p class="subtitle center">Why Dr. Matthew Anderson?</p>
+      <div class="video-box">
+        <img src="static/images/video-cover.jpg" alt="Video">
+        <button class="play-btn" aria-label="Play"><svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+      </div>
+      <h2>A dedicated doctor with the core mission to help</h2>
+      <p class="description center">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quam proin nibh cursus at sed sagittis amet, sed. Tristique id nibh lobortis nunc elementum. Tellus quam mauris aenean turpis vulputate sodales nullam lobortis. Vulputate tortor tincidunt.</p>
+      <div class="badges-row">
+        <div class="badge-pill"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>+15 years of experience</span></div>
+        <div class="badge-pill"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><span>Urgent 24 hour service</span></div>
+        <div class="badge-pill"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></svg><span>High quality care</span></div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <h2>What our great customers say about Dr. Matthew Anderson</h2>
+      <p class="description center">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
+      <div class="testimonials-wrapper">
+        <button class="slider-arrow">&#8249;</button>
+        <div class="testimonials-grid">
+          <article class="review-card">
+            <p class="review-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
+            <div class="reviewer"><img src="static/images/avatar1.jpg" alt="Samy"><div><h4>Samy White</h4><span>Cardiology Patient</span></div></div>
+          </article>
+          <article class="review-card">
+            <p class="review-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
+            <div class="reviewer"><img src="static/images/avatar2.jpg" alt="Arthur"><div><h4>Arthur Northon</h4><span>Nutrion Patient</span></div></div>
+          </article>
+          <article class="review-card">
+            <p class="review-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
+            <div class="reviewer"><img src="static/images/avatar3.jpg" alt="Kevin"><div><h4>Kevin Smith</h4><span>Orthopedics Patient</span></div></div>
+          </article>
+          <article class="review-card">
+            <p class="review-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
+            <div class="reviewer"><img src="static/images/avatar4.jpg" alt="Amanda"><div><h4>Amanda Jackson</h4><span>Ophthalmology Patient</span></div></div>
+          </article>
+        </div>
+        <button class="slider-arrow">&#8250;</button>
+      </div>
+    </section>
+
