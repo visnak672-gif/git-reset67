@@ -30,6 +30,65 @@
     .f-card h4 { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
     .f-card p { font-size: 11px; color: rgba(255,255,255,0.85); line-height: 1.4; }
     @media (max-width: 900px) { .hero { flex-direction: column; text-align: center; } .features { grid-template-columns: 1fr; margin-bottom: 0; } nav { display: none; } }
+
+    /* Services section - BS-422 */
+    .services-section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 42px;
+      padding: 75px 10px 20px;
+      margin-top: 145px;
+      border-top: 1px solid #e4ebf6;
+      scroll-margin-top: 24px;
+    }
+    .services-text {
+      flex: 1;
+      max-width: 470px;
+    }
+    .services-section h2 {
+      color: #151c2c;
+      font-size: 30px;
+      line-height: 1.25;
+      font-weight: 700;
+      margin: 0 0 16px;
+    }
+    .services-section .desc {
+      margin-bottom: 24px;
+    }
+    .services-art {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .services-art img {
+      display: block;
+      width: 100%;
+      max-width: 420px;
+      height: auto;
+      mix-blend-mode: multiply;
+    }
+    @media (max-width: 900px) {
+      .services-section {
+        flex-direction: column;
+        text-align: center;
+        gap: 24px;
+        padding: 55px 10px 10px;
+        margin-top: 55px;
+      }
+      .services-text {
+        max-width: 100%;
+      }
+      .services-section h2 {
+        font-size: 27px;
+      }
+      .services-art img {
+        max-width: 350px;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -39,7 +98,7 @@
       <nav>
         <a href="#" class="active">Home</a>
         <a href="#">About</a>
-        <a href="#">Services</a>
+        <a href="#services">Services</a>
         <a href="#">Contact</a>
       </nav>
       <a href="#" class="btn">💬 Book Now</a>
@@ -71,6 +130,23 @@
       <div class="f-card">
         <div class="f-icon">+</div>
         <div><h4>High quality care</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></div>
+      </div>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="services-text">
+        <span class="sub">Services</span>
+        <h2>Experienced in multiple medical practices</h2>
+        <p class="desc">
+          We provide thoughtful medical care and support for your health.
+          Our goal is to make every visit comfortable, clear, and helpful.
+        </p>
+        <a href="#" class="btn">💬 Book an appointment</a>
+      </div>
+
+      <div class="services-art">
+        <img src="static/images/services-medical.png"
+             alt="Medical illustration with a doctor, X-ray, medicine and stethoscope">
       </div>
     </section>
   </div>
