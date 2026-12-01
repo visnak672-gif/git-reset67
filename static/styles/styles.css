@@ -59,3 +59,132 @@ img {
     -webkit-text-fill-color: transparent;
     color: transparent;
 }
+
+/* ===== Продолжение ===== */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; padding: 20px; }
+.main-section { display: flow-root; }
+.main-section header { align-items: center; }
+.header-logo h1 { margin-bottom: 0; }
+
+/* Меню */
+.header-nav { display: flex; gap: 40px; }
+.header-nav a { color: #8c96a8; text-decoration: none; font-size: 15px; }
+.header-nav a:hover,
+.header-nav a.active { color: #2f7ffd; }
+
+/* Кнопки */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 30px;
+    border-radius: 50px;
+    background: linear-gradient(to right, #3a8ef6, #5358ff);
+    box-shadow: 0 10px 24px rgba(59, 110, 255, 0.25);
+    color: #fff;
+    font-size: 14px;
+    text-decoration: none;
+    transition: transform 0.2s;
+}
+.btn:hover { transform: translateY(-2px); }
+.icon,
+.feature-icon {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+}
+.icon { width: 20px; height: 20px; }
+
+/* Тексты */
+.subtitle { margin: 0 0 14px; color: #2cc4b0; font-size: 18px; }
+.description { margin: 0 0 32px; color: #8c96a8; font-size: 14px; line-height: 1.7; }
+
+/* Первый экран */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 50px 120px 60px;
+}
+.hero h2 { margin: 0 0 22px; color: #101a33; font-size: 40px; line-height: 1.25; }
+.hero-image { text-align: center; }
+.hero-image img { display: block; margin: 0 auto; mix-blend-mode: multiply; }
+
+/* Синие карточки */
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    padding: 20px 100px;
+}
+.feature-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    border-radius: 12px;
+    background: linear-gradient(to right, #1877f2, #3b82f6);
+    box-shadow: 0 12px 24px rgba(24, 119, 242, 0.25);
+    color: #fff;
+}
+.feature-icon { width: 40px; height: 40px; }
+.feature-card h3 { margin: 0 0 4px; font-size: 15px; font-weight: 600; }
+.feature-card p { margin: 0; font-size: 11px; line-height: 1.5; opacity: 0.85; }
+
+/* About me */
+.about {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: 90px;
+    padding: 140px 120px 110px;
+}
+.about-image { position: relative; }
+.about-image > img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 6 / 5;
+    object-fit: cover;
+    border: 6px solid #ffc83d;
+    background-color: #dce8f5;
+}
+.about h2 { margin: 0 0 22px; color: #101a33; font-size: 28px; line-height: 1.4; }
+
+/* Плюсики */
+.plus { position: absolute; z-index: 1; width: var(--size); height: var(--size); }
+.plus::before,
+.plus::after {
+    content: "";
+    position: absolute;
+    border-radius: 3px;
+    background: linear-gradient(135deg, #5fd9d0, #25a9b5);
+}
+.plus::before { top: 35%; left: 0; width: 100%; height: 30%; }
+.plus::after { top: 0; left: 35%; width: 30%; height: 100%; }
+.plus-top    { --size: 16px; top: -34px; left: 60%; }
+.plus-right  { --size: 30px; right: -36px; top: 62%; }
+.plus-left   { --size: 20px; left: -30px; top: 24%; }
+.plus-bottom { --size: 34px; left: 12%; bottom: -26px; }
+
+/* Планшет */
+@media (max-width: 1000px) {
+    .hero, .about { padding-left: 40px; padding-right: 40px; gap: 50px; }
+    .features { grid-template-columns: 1fr; padding-left: 40px; padding-right: 40px; }
+}
+
+/* Телефон */
+@media (max-width: 700px) {
+    body { padding: 8px; }
+    .main-section header { margin: 20px; flex-wrap: wrap; gap: 20px; }
+    .header-nav { order: 3; width: 100%; justify-content: space-between; gap: 10px; }
+    .header-logo { margin-right: 40px; }
+    .hero, .about { grid-template-columns: 1fr; padding: 30px 36px 50px; text-align: center; }
+    .features { padding: 0 20px 20px; }
+    .hero h2 { font-size: 30px; }
+}
